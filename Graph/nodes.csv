@@ -1,0 +1,11 @@
+id,name,type
+1010,supplier_capacity_drop,supply_disruption
+1011,lead_time_increase,supply_disruption
+1012,material_cost_increase,supply_disruption
+1020,alternative_supplier,disruption_mitigation
+1021,high_volume_purchasing,disruption_mitigation
+1022,production_replanning,disruption_mitigation
+1023,advance_purchasing,disruption_mitigation
+1030,labor_strike,disruption_event_news
+1031,factory_fire,disruption_event_news
+1032,natural_disaster,disruption_event_news

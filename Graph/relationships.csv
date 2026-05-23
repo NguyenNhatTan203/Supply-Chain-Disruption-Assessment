@@ -1,0 +1,13 @@
+start_id,end_id,type,probability
+1030,1010,impact,0.7
+1030,1011,impact,0.6
+1031,1010,impact,0.9
+1031,1011,impact,0.3
+1032,1010,impact,0.4
+1032,1011,impact,0.3
+1032,1012,impact,0.2
+1010,1020,mitigation,0.8
+1010,1022,mitigation,0.2
+1011,1020,mitigation,0.7
+1011,1021,mitigation,0.6
+1012,1023,mitigation,0.5

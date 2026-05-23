@@ -1,0 +1,13 @@
+Installation:
+- Install as normal
+Start:
+- Start Neo4j Desktop
+- Select project/Database
+- Can view DB detail
+- Star DB for usage
+- After DB started, open neo4j Browser
+- In Neo4j Browser, use cypher command (query) for view the graph
+- Some common cypher:
+1. To view the entire graph: 
+2. To display graph data: MATCH (a)-[r]->(b) RETURN a.column_name, b.column_name, type(r), r.propability_name; 
+3. Get everything from the graph: MATCH (a)-[r]->(b) RETURN a.name,a.type, b.name,b.type, type(r), r.probability ORDER BY a.type;
